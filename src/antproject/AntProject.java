@@ -20,6 +20,18 @@ class Diak {
         return kor;
     }
 
+    public void setKor(int kor) {
+        this.kor = kor;
+    }
+
+    public void setNev(String nev) {
+        this.nev = nev;
+    }
+    
+    public void szuletesnap(){
+        kor++;
+    }
+
     @Override
     public String toString() {
         return "Ember{nev='" + nev + "', kor=" + kor + "}";
@@ -40,6 +52,7 @@ public class AntProject {
         // JSON formátumú string -> Osztály
         String bejovoJson = "{\"nev\":\"Nagy Enciklopédia\",\"kor\":71}";
         Diak visszaAlakitottEmber = gson.fromJson(bejovoJson, Diak.class);
+        visszaAlakitottEmber.szuletesnap();
         System.out.println("Visszaalakitott objektum: " + visszaAlakitottEmber);
         System.out.println(visszaAlakitottEmber.toString());
     }
