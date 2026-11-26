@@ -2,13 +2,13 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
 
-package com.mycompany.mavenproject;
+package com.mycompany.maven;
 
 /**
  *
  * @author huszar.fruzsina
  */
-public class Mavenproject {
+public class MAVEN {
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
